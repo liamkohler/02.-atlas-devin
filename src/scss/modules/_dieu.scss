@@ -1,0 +1,56 @@
+.dieu-carte {
+  border: solid 2px;
+  border-radius: 8px;
+  margin: 12px;
+  overflow: hidden;
+}
+
+.dieu-name {
+  display: flex;
+  flex-direction: column;
+  gap: 160px;
+  padding: 12px;
+  background-size: cover;
+  background-position: center;
+  img {
+    width: 24px;
+    height: 24px;
+    align-self: flex-end;
+  }
+  h3 {
+    background-color: var(--background);
+    padding: 12px;
+    margin: -12px;
+    width: fit-content;
+  }
+}
+
+.dieu-info {
+  padding: 12px;
+  background-color: var(--background);
+}
+
+.dieu-type {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dieu-role {
+}
+
+.dieu-grec {
+  border-color: var(--bleu);
+}
+.dieu-romain {
+  border-color: var(--rouge);
+}
+.dieu-egiptien {
+  border-color: var(--jaune);
+}
+.dieu-nordique {
+  border-color: var(--vert);
+}
+
+.dieu-athena {
+  background-image: url(../img/dieu/athena.png);
+}

@@ -1,0 +1,38 @@
+.dieuDJ-container {
+  padding: 12px 16px;
+  border: 2px solid var(--Text-main, #515050);
+  border-radius: 8px;
+}
+
+.dieuDJ-description {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.dieuDJ-section-name {
+  color: var(--Text-main, #515050);
+}
+
+.dieuDJ-title {
+}
+
+.dieuDJ-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dieuDJ-savoir-plus {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  a {
+    color: var(--Text-main, #515050);
+    font-size: 20px;
+    text-underline-offset: 17.5%; /* 3.5px */
+    text-underline-position: from-font;
+  }
+}

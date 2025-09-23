@@ -1,3 +1,15 @@
+html {
+  --bleu: #27a6f7;
+  --jaune: #f7b227;
+  --vert: #179b5c;
+  --rouge: #f73d27;
+  --background-component: #bcbfc3;
+  --background: #fff;
+  --text-main: #515050;
+  --text-secondary: #000;
+  scroll-behavior: smooth;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -11,4 +23,78 @@ a {
 img,
 video {
   display: block;
+}
+
+header {
+  background-color: var(--background-component);
+}
+
+main {
+  padding: 20px;
+}
+
+footer {
+  display: flex;
+  padding: 20px 12px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  background-color: var(--background-component);
+  padding: 12px 20px;
+  color: var(--Text-secondary);
+  font-size: 20px;
+  ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 20px;
+  }
+}
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-copyright {
+  border-top: solid 1px var(--text-secondary);
+  padding-top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  font-size: 16px;
+}
+
+.atlas-divin {
+  color: var(--text-secondary);
+  font-size: 40px;
+}
+
+h1 {
+  display: flex;
+  padding-bottom: 24px;
+
+  color: var(--Text-main, #515050);
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: var(--Text-main, #515050);
+  font-size: 24px;
+  font-weight: 400;
+}
+
+h3 {
+  color: var(--Text-main, #515050);
+  font-size: 20px;
+  font-weight: 400;
+}
+
+p {
+  color: var(--Text-main, #515050);
+  font-size: 20px;
 }
