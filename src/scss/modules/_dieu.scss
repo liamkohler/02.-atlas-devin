@@ -1,7 +1,13 @@
+.dieu-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+}
+
 .dieu-carte {
   border: solid 2px;
   border-radius: 8px;
-  margin: 12px;
   overflow: hidden;
 }
 
@@ -28,6 +34,9 @@
 .dieu-info {
   padding: 12px;
   background-color: var(--background);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .dieu-type {
@@ -53,4 +62,41 @@
 
 .dieu-athena {
   background-image: url(../img/dieu/athena.png);
+}
+
+.dieu-mars {
+  background-image: url(../img/dieu/mars.png);
+}
+
+.dieu-ra {
+  background-image: url(../img/dieu/ra.png);
+}
+
+.dieu-freya {
+  background-image: url(../img/dieu/freya.png);
+}
+
+.dieu-loki {
+  background-image: url(../img/dieu/loki.png);
+}
+
+.dieu-artemis {
+  background-image: url(../img/dieu/artemis.png);
+}
+
+.dieu-anubis {
+  background-image: url(../img/dieu/anubis.png);
+}
+
+.dieu-zeus {
+  background-image: url(../img/dieu/zeus.png);
+}
+.dieu-lucifer {
+  background-image: url(../img/dieu/lucifer.png);
+}
+.dieu-hel {
+  background-image: url(../img/dieu/hel.png);
+}
+.dieu-iris {
+  background-image: url(../img/dieu/iris.png);
 }
